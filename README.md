@@ -2,19 +2,20 @@
 ***
 
 ## Task
-TODO - What is the problem? And where is the challenge?
+This script scrapes the trending repositories from GitHub.
 
 ## Description
-TODO - How have you solved the problem?
+Part 0: List the trending repositories
+Part 1: extract all the instances of HTML code of repository rows and return them as a list
+Part 2: extract the HTML code of repository rows and return a list of dictionaries with the required information
+Part 4: Format Write a function prototyped: def format(repositories_data) taking a repository array of hash and transforming it and returning it into a CSV string. Each column will be separated by , and each line by \n The columns will be Developer,Repository Name,Number of Stars
+
 
 ## Installation
-TODO - How to install your project? npm install? make? make re?
+Python is the programming language used here. Special package is bs4 from BeautifulSoup python is used here.
 
 ## Usage
-TODO - How does it work?
-```
-./my_project argument1 argument2
-```
+Collects and analyses the data from a website
 
 ### The Core Team
 
